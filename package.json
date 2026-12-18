@@ -1,0 +1,60 @@
+{
+  "name": "@mitim-s/mitim-xml-cgm",
+  "version": "1.4.2",
+  "description": "CGM (ISO/IEC 8632 binary encoding, WebCGM) to SVG converter",
+  "keywords": [
+    "cgm",
+    "webcgm",
+    "svg",
+    "converter",
+    "iso-8632",
+    "s1000d",
+    "ata",
+    "technical-illustration"
+  ],
+  "license": "Apache-2.0",
+  "author": "MITIM Professional Services DOO",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mitim-s/mitim-xml-cgm.git"
+  },
+  "homepage": "https://github.com/mitim-s/mitim-xml-cgm#readme",
+  "bugs": {
+    "url": "https://github.com/mitim-s/mitim-xml-cgm/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "mitim-xml-cgm": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "node build.ts",
+    "prepack": "node build.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}

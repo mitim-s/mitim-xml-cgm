@@ -1,0 +1,12 @@
+@mitim-s/mitim-xml-cgm
+Copyright (C) 2026 MITIM Professional Services DOO
+
+This product includes software from pdf.js (https://github.com/mozilla/pdf.js),
+Apache License 2.0:
+  src/vendor/ccitt.js: the CCITT fax decoder of pdf.js v5.6.205, src/core/ccitt.js
+  Copyright 2012 Mozilla Foundation
+  Copyright 1996-2003 Glyph & Cog, LLC (a JavaScript port of the XPDF CCITT decoder)
+  src/metrics.ts: glyph widths of the standard PDF fonts, generated from pdf.js v5.6.205
+  src/core/metrics.js and src/core/glyphlist.js
+  Copyright 2012 Mozilla Foundation
+  (the widths are those of the Adobe Core 14 AFM font metrics files)

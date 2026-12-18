@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (C) 2026 MITIM Professional Services DOO
+
+# LF everywhere: the README test and the npm package expect it
+* text=auto eol=lf
+*.cgm binary
+*.png binary
